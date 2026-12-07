@@ -2,11 +2,12 @@
 
 # Hi👋, I'm Wenhao
 
-<a href="https://ghfind.com/u/liyinred?ref=badge"><img src="https://ghfind.com/api/card/mini/liyinred?theme=dark" alt="GitHub Roast score card" width="440" /></a>
-
 <img alt="github stats" src="https://pixel-profile.vercel.app/api/github-stats?username=liyinred&theme=fuji&hide=rank&include_all_commits=true">
 
 </div>
+
+### GitHub Roast score card
+<a href="https://ghfind.com/u/liyinred?ref=badge"><img src="https://ghfind.com/api/card/mini/liyinred?theme=dark" alt="GitHub Roast score card" width="440" /></a>
 
 ### Tech Stack
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
