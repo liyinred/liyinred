@@ -2,16 +2,18 @@
 
 # Hi👋, I'm Wenhao
 
+<a href="https://ghfind.com/u/liyinred?ref=badge"><img src="https://ghfind.com/api/card/mini/liyinred?theme=dark" alt="GitHub Roast score card" width="440" /></a>
+
 <img alt="github stats" src="https://pixel-profile.vercel.app/api/github-stats?username=liyinred&theme=fuji&hide=rank&include_all_commits=true">
 
 </div>
 
 ### Tech Stack
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![LaTeX](https://img.shields.io/badge/LaTeX-47A141?style=for-the-badge&logo=latex&logoColor=white)
 ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=sqlite&logoColor=white)
+![LaTeX](https://img.shields.io/badge/LaTeX-47A141?style=for-the-badge&logo=latex&logoColor=white)
 
 ### AI Coding Tools
 ![Codex](https://img.shields.io/badge/Codex-8E75C2?style=for-the-badge&logo=anthropic&logoColor=white)
