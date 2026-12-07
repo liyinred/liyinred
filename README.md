@@ -17,11 +17,15 @@
 
 ### AI Coding Tools
 <p>
-  <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/codex-color.svg" width="40" height="40" align="center" alt="Codex" />
-  &nbsp;
-  <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/claude-color.svg" width="40" height="40" align="center" alt="Claude" />
-  &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="40" height="40" align="center" alt="VS Code" />
+  <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/codex-color.svg" width="40" alt="Codex" />
+  &nbsp;&nbsp;
+  <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/claude-color.svg" width="40" alt="Claude" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="40" alt="VS Code" />
+  &nbsp;&nbsp;
+  <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/huggingface-color.svg" width="40" alt="Hugging Face" />
+  &nbsp;&nbsp;
+  <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/modelscope-color.svg" width="40" alt="ModelScope" />
 </p>
 
 ### Links
